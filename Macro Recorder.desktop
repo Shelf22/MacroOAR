@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Mouse & Keyboard Macro Recorder
+Comment=Record and replay humanized mouse/keyboard macros
+Exec=/home/shelf22/Documents/MacroOAR/run_macro_gui.sh
+Icon=input-mouse
+Terminal=false
+Categories=Utility;
+StartupNotify=true
