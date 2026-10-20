@@ -78,7 +78,7 @@ In the app:
 
 ### Desktop shortcut
 
-`Macro Recorder.desktop` launches the GUI from your applications menu or desktop. Its `Exec` path is a hardcoded absolute path for this machine, so if you move the project folder, update that path, or just regenerate the shortcut for your own system instead of relying on the one in this repo.
+`Macro Recorder.desktop` launches the GUI from your file manager or desktop. It finds `run_macro_gui.sh` next to itself, so it works wherever the project folder is. To put it in your applications menu, copy it to `~/.local/share/applications/` and change its `Exec` line to the full path of `run_macro_gui.sh`.
 
 ## Notes and caveats
 

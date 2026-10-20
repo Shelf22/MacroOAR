@@ -2,7 +2,7 @@
 Type=Application
 Name=Mouse & Keyboard Macro Recorder
 Comment=Record and replay humanized mouse/keyboard macros
-Exec=/home/shelf22/Documents/MacroOAR/run_macro_gui.sh
+Exec=sh -c 'exec "$(dirname "$0")/run_macro_gui.sh"' %k
 Icon=input-mouse
 Terminal=false
 Categories=Utility;
